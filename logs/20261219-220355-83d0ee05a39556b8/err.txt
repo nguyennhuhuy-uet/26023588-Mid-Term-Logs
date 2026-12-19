@@ -1,0 +1,42 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-3la7794r\main.py", line 18, in <module>
+    a.b=parts
+    ^
+NameError: name 'a' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-jwf99ztw\main.py", line 18, in <module>
+    a.b=parts
+    ^
+NameError: name 'a' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-qoilwoiq\main.py", line 18, in <module>
+    a.b=parts
+    ^
+NameError: name 'a' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-4bpwx3rg\main.py", line 18, in <module>
+    a.b=parts
+    ^
+NameError: name 'a' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-59acouf1\main.py", line 18, in <module>
+    a.b=parts
+    ^
+NameError: name 'a' is not defined
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-piw1qv3a\main.py", line 18, in <module>
+    a.b=parts
+    ^
+NameError: name 'a' is not defined
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-ws1w7qbk\main.py", line 18, in <module>
+    a.b=parts
+    ^
+NameError: name 'a' is not defined

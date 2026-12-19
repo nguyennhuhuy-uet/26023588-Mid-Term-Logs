@@ -1,0 +1,126 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-2kvy3goq\main.py", line 19, in <module>
+    print(is_isomorphic(a, b))
+          ~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-2kvy3goq\main.py", line 7, in is_isomorphic
+    for char_a, char_b in zip(a.b):
+                              ^^^
+AttributeError: 'str' object has no attribute 'b'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-sn2v77k3\main.py", line 19, in <module>
+    print(is_isomorphic(a, b))
+          ~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-sn2v77k3\main.py", line 7, in is_isomorphic
+    for char_a, char_b in zip(a.b):
+                              ^^^
+AttributeError: 'str' object has no attribute 'b'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-7f811n0q\main.py", line 19, in <module>
+    print(is_isomorphic(a, b))
+          ~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-7f811n0q\main.py", line 7, in is_isomorphic
+    for char_a, char_b in zip(a.b):
+                              ^^^
+AttributeError: 'str' object has no attribute 'b'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-xhokeck4\main.py", line 19, in <module>
+    print(is_isomorphic(a, b))
+          ~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-xhokeck4\main.py", line 7, in is_isomorphic
+    for char_a, char_b in zip(a.b):
+                              ^^^
+AttributeError: 'str' object has no attribute 'b'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-6s5uv5ve\main.py", line 19, in <module>
+    print(is_isomorphic(a, b))
+          ~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-6s5uv5ve\main.py", line 7, in is_isomorphic
+    for char_a, char_b in zip(a.b):
+                              ^^^
+AttributeError: 'str' object has no attribute 'b'
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-11x1ailo\main.py", line 19, in <module>
+    print(is_isomorphic(a, b))
+          ~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-11x1ailo\main.py", line 7, in is_isomorphic
+    for char_a, char_b in zip(a.b):
+                              ^^^
+AttributeError: 'str' object has no attribute 'b'
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-axufsz24\main.py", line 19, in <module>
+    print(is_isomorphic(a, b))
+          ~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-axufsz24\main.py", line 7, in is_isomorphic
+    for char_a, char_b in zip(a.b):
+                              ^^^
+AttributeError: 'str' object has no attribute 'b'
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-2dcr061t\main.py", line 19, in <module>
+    print(is_isomorphic(a, b))
+          ~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-2dcr061t\main.py", line 7, in is_isomorphic
+    for char_a, char_b in zip(a.b):
+                              ^^^
+AttributeError: 'str' object has no attribute 'b'
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-d6lejqyc\main.py", line 19, in <module>
+    print(is_isomorphic(a, b))
+          ~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-d6lejqyc\main.py", line 7, in is_isomorphic
+    for char_a, char_b in zip(a.b):
+                              ^^^
+AttributeError: 'str' object has no attribute 'b'
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-ksvvvxmu\main.py", line 19, in <module>
+    print(is_isomorphic(a, b))
+          ~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-ksvvvxmu\main.py", line 7, in is_isomorphic
+    for char_a, char_b in zip(a.b):
+                              ^^^
+AttributeError: 'str' object has no attribute 'b'
+=== #11 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-39jpxqrr\main.py", line 19, in <module>
+    print(is_isomorphic(a, b))
+          ~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-39jpxqrr\main.py", line 7, in is_isomorphic
+    for char_a, char_b in zip(a.b):
+                              ^^^
+AttributeError: 'str' object has no attribute 'b'
+=== #12 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-73a1dhfw\main.py", line 19, in <module>
+    print(is_isomorphic(a, b))
+          ~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-73a1dhfw\main.py", line 7, in is_isomorphic
+    for char_a, char_b in zip(a.b):
+                              ^^^
+AttributeError: 'str' object has no attribute 'b'
+=== #13 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-g8afqugq\main.py", line 19, in <module>
+    print(is_isomorphic(a, b))
+          ~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-g8afqugq\main.py", line 7, in is_isomorphic
+    for char_a, char_b in zip(a.b):
+                              ^^^
+AttributeError: 'str' object has no attribute 'b'
+=== #14 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-p0cj1z96\main.py", line 19, in <module>
+    print(is_isomorphic(a, b))
+          ~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-p0cj1z96\main.py", line 7, in is_isomorphic
+    for char_a, char_b in zip(a.b):
+                              ^^^
+AttributeError: 'str' object has no attribute 'b'
