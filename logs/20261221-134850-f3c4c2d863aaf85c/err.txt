@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-zffw7z1w\main.py", line 3
+    print(f{"F.2f}")
+                   ^
+SyntaxError: closing parenthesis ')' does not match opening parenthesis '{'
+=== #2 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-dt89a5uf\main.py", line 3
+    print(f{"F.2f}")
+                   ^
+SyntaxError: closing parenthesis ')' does not match opening parenthesis '{'
+=== #3 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-j8_o8soj\main.py", line 3
+    print(f{"F.2f}")
+                   ^
+SyntaxError: closing parenthesis ')' does not match opening parenthesis '{'
+=== #4 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-yt9kq1gg\main.py", line 3
+    print(f{"F.2f}")
+                   ^
+SyntaxError: closing parenthesis ')' does not match opening parenthesis '{'
+=== #5 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-5lvbygcc\main.py", line 3
+    print(f{"F.2f}")
+                   ^
+SyntaxError: closing parenthesis ')' does not match opening parenthesis '{'

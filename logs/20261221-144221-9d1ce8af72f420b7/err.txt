@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-nnz5vomk\main.py", line 11
+    print(f"{A(x1,y1:)})
+              ^
+SyntaxError: f-string: expecting '=', or '!', or ':', or '}'
+=== #2 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-a9fl3jd4\main.py", line 11
+    print(f"{A(x1,y1:)})
+              ^
+SyntaxError: f-string: expecting '=', or '!', or ':', or '}'
+=== #3 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-ogt2dsvd\main.py", line 11
+    print(f"{A(x1,y1:)})
+              ^
+SyntaxError: f-string: expecting '=', or '!', or ':', or '}'
+=== #4 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-uoaw4mxa\main.py", line 11
+    print(f"{A(x1,y1:)})
+              ^
+SyntaxError: f-string: expecting '=', or '!', or ':', or '}'
+=== #5 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-_1phxme3\main.py", line 11
+    print(f"{A(x1,y1:)})
+              ^
+SyntaxError: f-string: expecting '=', or '!', or ':', or '}'
+=== #6 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-mddgs0ma\main.py", line 11
+    print(f"{A(x1,y1:)})
+              ^
+SyntaxError: f-string: expecting '=', or '!', or ':', or '}'
+=== #7 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-56n92qs6\main.py", line 11
+    print(f"{A(x1,y1:)})
+              ^
+SyntaxError: f-string: expecting '=', or '!', or ':', or '}'
+=== #8 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-hkrn1foz\main.py", line 11
+    print(f"{A(x1,y1:)})
+              ^
+SyntaxError: f-string: expecting '=', or '!', or ':', or '}'
+=== #9 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-cykz7hwj\main.py", line 11
+    print(f"{A(x1,y1:)})
+              ^
+SyntaxError: f-string: expecting '=', or '!', or ':', or '}'
+=== #10 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-mhx2j3qp\main.py", line 11
+    print(f"{A(x1,y1:)})
+              ^
+SyntaxError: f-string: expecting '=', or '!', or ':', or '}'

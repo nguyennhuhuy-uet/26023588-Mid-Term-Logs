@@ -1,0 +1,60 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-0gbw387s\main.py", line 3, in <module>
+    x1,y1= list(float,input().split())
+           ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: list expected at most 1 argument, got 2
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-p_nj26uf\main.py", line 3, in <module>
+    x1,y1= list(float,input().split())
+           ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: list expected at most 1 argument, got 2
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-x3fvcwdh\main.py", line 3, in <module>
+    x1,y1= list(float,input().split())
+           ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: list expected at most 1 argument, got 2
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-824pl8tk\main.py", line 3, in <module>
+    x1,y1= list(float,input().split())
+           ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: list expected at most 1 argument, got 2
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-4zev47pw\main.py", line 3, in <module>
+    x1,y1= list(float,input().split())
+           ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: list expected at most 1 argument, got 2
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-adhwicte\main.py", line 3, in <module>
+    x1,y1= list(float,input().split())
+           ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: list expected at most 1 argument, got 2
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-ybx8nd3c\main.py", line 3, in <module>
+    x1,y1= list(float,input().split())
+           ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: list expected at most 1 argument, got 2
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-614ut5kp\main.py", line 3, in <module>
+    x1,y1= list(float,input().split())
+           ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: list expected at most 1 argument, got 2
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-7hu1x8vt\main.py", line 3, in <module>
+    x1,y1= list(float,input().split())
+           ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: list expected at most 1 argument, got 2
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-iaow9sva\main.py", line 3, in <module>
+    x1,y1= list(float,input().split())
+           ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: list expected at most 1 argument, got 2

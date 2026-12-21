@@ -1,0 +1,60 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-uy072cbx\main.py", line 8, in <module>
+    x1,y1=[]
+    ^^^^^
+ValueError: not enough values to unpack (expected 2, got 0)
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-yi4mlj5x\main.py", line 8, in <module>
+    x1,y1=[]
+    ^^^^^
+ValueError: not enough values to unpack (expected 2, got 0)
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-7mfo_t6i\main.py", line 8, in <module>
+    x1,y1=[]
+    ^^^^^
+ValueError: not enough values to unpack (expected 2, got 0)
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-j846obmd\main.py", line 8, in <module>
+    x1,y1=[]
+    ^^^^^
+ValueError: not enough values to unpack (expected 2, got 0)
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-m1ftpmh1\main.py", line 8, in <module>
+    x1,y1=[]
+    ^^^^^
+ValueError: not enough values to unpack (expected 2, got 0)
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-x1ywce4g\main.py", line 8, in <module>
+    x1,y1=[]
+    ^^^^^
+ValueError: not enough values to unpack (expected 2, got 0)
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-9tjeh9b_\main.py", line 8, in <module>
+    x1,y1=[]
+    ^^^^^
+ValueError: not enough values to unpack (expected 2, got 0)
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-y4dhytb9\main.py", line 8, in <module>
+    x1,y1=[]
+    ^^^^^
+ValueError: not enough values to unpack (expected 2, got 0)
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-l8hrnezc\main.py", line 8, in <module>
+    x1,y1=[]
+    ^^^^^
+ValueError: not enough values to unpack (expected 2, got 0)
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-9kc836jq\main.py", line 8, in <module>
+    x1,y1=[]
+    ^^^^^
+ValueError: not enough values to unpack (expected 2, got 0)

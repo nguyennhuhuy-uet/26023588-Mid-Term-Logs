@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-njtjsfby\main.py", line 8
+    if R>kc: print('A'+([x1],[y1]) " nam ngoai duong tron")
+                      ^^^^^^^^^^^^
+SyntaxError: invalid syntax. Is this intended to be part of the string?
+=== #2 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-0f7z1bey\main.py", line 8
+    if R>kc: print('A'+([x1],[y1]) " nam ngoai duong tron")
+                      ^^^^^^^^^^^^
+SyntaxError: invalid syntax. Is this intended to be part of the string?
+=== #3 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-e9cpbjtl\main.py", line 8
+    if R>kc: print('A'+([x1],[y1]) " nam ngoai duong tron")
+                      ^^^^^^^^^^^^
+SyntaxError: invalid syntax. Is this intended to be part of the string?
+=== #4 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-prhgeqow\main.py", line 8
+    if R>kc: print('A'+([x1],[y1]) " nam ngoai duong tron")
+                      ^^^^^^^^^^^^
+SyntaxError: invalid syntax. Is this intended to be part of the string?
+=== #5 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-i0krgprb\main.py", line 8
+    if R>kc: print('A'+([x1],[y1]) " nam ngoai duong tron")
+                      ^^^^^^^^^^^^
+SyntaxError: invalid syntax. Is this intended to be part of the string?
+=== #6 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-m1h_txcq\main.py", line 8
+    if R>kc: print('A'+([x1],[y1]) " nam ngoai duong tron")
+                      ^^^^^^^^^^^^
+SyntaxError: invalid syntax. Is this intended to be part of the string?
+=== #7 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-xsugss5u\main.py", line 8
+    if R>kc: print('A'+([x1],[y1]) " nam ngoai duong tron")
+                      ^^^^^^^^^^^^
+SyntaxError: invalid syntax. Is this intended to be part of the string?
+=== #8 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-8_gu5ztr\main.py", line 8
+    if R>kc: print('A'+([x1],[y1]) " nam ngoai duong tron")
+                      ^^^^^^^^^^^^
+SyntaxError: invalid syntax. Is this intended to be part of the string?
+=== #9 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-ozn6d3ek\main.py", line 8
+    if R>kc: print('A'+([x1],[y1]) " nam ngoai duong tron")
+                      ^^^^^^^^^^^^
+SyntaxError: invalid syntax. Is this intended to be part of the string?
+=== #10 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-l8oggc6d\main.py", line 8
+    if R>kc: print('A'+([x1],[y1]) " nam ngoai duong tron")
+                      ^^^^^^^^^^^^
+SyntaxError: invalid syntax. Is this intended to be part of the string?

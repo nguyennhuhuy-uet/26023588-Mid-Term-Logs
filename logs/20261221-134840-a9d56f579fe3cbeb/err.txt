@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-kwtqs_sf\main.py", line 3
+    print({f"F.2f}")
+                 ^
+SyntaxError: f-string: single '}' is not allowed
+=== #2 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-y77avf0w\main.py", line 3
+    print({f"F.2f}")
+                 ^
+SyntaxError: f-string: single '}' is not allowed
+=== #3 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-mn34d0a8\main.py", line 3
+    print({f"F.2f}")
+                 ^
+SyntaxError: f-string: single '}' is not allowed
+=== #4 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-ncuso91k\main.py", line 3
+    print({f"F.2f}")
+                 ^
+SyntaxError: f-string: single '}' is not allowed
+=== #5 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-2l4dat6p\main.py", line 3
+    print({f"F.2f}")
+                 ^
+SyntaxError: f-string: single '}' is not allowed

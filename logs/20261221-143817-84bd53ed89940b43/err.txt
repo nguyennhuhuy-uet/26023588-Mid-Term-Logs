@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-7s2myoxy\main.py", line 8
+    if R>kc: print('A'{[x1],[y1]}" nam ngoai duong tron")
+                      ^^^^^^^^^^^
+SyntaxError: invalid syntax. Is this intended to be part of the string?
+=== #2 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-4ltebixe\main.py", line 8
+    if R>kc: print('A'{[x1],[y1]}" nam ngoai duong tron")
+                      ^^^^^^^^^^^
+SyntaxError: invalid syntax. Is this intended to be part of the string?
+=== #3 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-97pajpgg\main.py", line 8
+    if R>kc: print('A'{[x1],[y1]}" nam ngoai duong tron")
+                      ^^^^^^^^^^^
+SyntaxError: invalid syntax. Is this intended to be part of the string?
+=== #4 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-tybcqfl6\main.py", line 8
+    if R>kc: print('A'{[x1],[y1]}" nam ngoai duong tron")
+                      ^^^^^^^^^^^
+SyntaxError: invalid syntax. Is this intended to be part of the string?
+=== #5 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-oqob1nki\main.py", line 8
+    if R>kc: print('A'{[x1],[y1]}" nam ngoai duong tron")
+                      ^^^^^^^^^^^
+SyntaxError: invalid syntax. Is this intended to be part of the string?
+=== #6 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-_6o6f_0d\main.py", line 8
+    if R>kc: print('A'{[x1],[y1]}" nam ngoai duong tron")
+                      ^^^^^^^^^^^
+SyntaxError: invalid syntax. Is this intended to be part of the string?
+=== #7 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-c20cyp2o\main.py", line 8
+    if R>kc: print('A'{[x1],[y1]}" nam ngoai duong tron")
+                      ^^^^^^^^^^^
+SyntaxError: invalid syntax. Is this intended to be part of the string?
+=== #8 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-5hq1782s\main.py", line 8
+    if R>kc: print('A'{[x1],[y1]}" nam ngoai duong tron")
+                      ^^^^^^^^^^^
+SyntaxError: invalid syntax. Is this intended to be part of the string?
+=== #9 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-k2g0_s4c\main.py", line 8
+    if R>kc: print('A'{[x1],[y1]}" nam ngoai duong tron")
+                      ^^^^^^^^^^^
+SyntaxError: invalid syntax. Is this intended to be part of the string?
+=== #10 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-sq7pjjw3\main.py", line 8
+    if R>kc: print('A'{[x1],[y1]}" nam ngoai duong tron")
+                      ^^^^^^^^^^^
+SyntaxError: invalid syntax. Is this intended to be part of the string?

@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-t62fm1mi\main.py", line 8
+    if R>kc: print(A([x1],y1]) "nam ngoai duong tron")
+                            ^
+SyntaxError: closing parenthesis ']' does not match opening parenthesis '('
+=== #2 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-34u8452l\main.py", line 8
+    if R>kc: print(A([x1],y1]) "nam ngoai duong tron")
+                            ^
+SyntaxError: closing parenthesis ']' does not match opening parenthesis '('
+=== #3 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-7mmhlcnj\main.py", line 8
+    if R>kc: print(A([x1],y1]) "nam ngoai duong tron")
+                            ^
+SyntaxError: closing parenthesis ']' does not match opening parenthesis '('
+=== #4 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-8gj8mj13\main.py", line 8
+    if R>kc: print(A([x1],y1]) "nam ngoai duong tron")
+                            ^
+SyntaxError: closing parenthesis ']' does not match opening parenthesis '('
+=== #5 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-bfddj2ez\main.py", line 8
+    if R>kc: print(A([x1],y1]) "nam ngoai duong tron")
+                            ^
+SyntaxError: closing parenthesis ']' does not match opening parenthesis '('
+=== #6 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-v5bwact1\main.py", line 8
+    if R>kc: print(A([x1],y1]) "nam ngoai duong tron")
+                            ^
+SyntaxError: closing parenthesis ']' does not match opening parenthesis '('
+=== #7 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-vn1zvyo8\main.py", line 8
+    if R>kc: print(A([x1],y1]) "nam ngoai duong tron")
+                            ^
+SyntaxError: closing parenthesis ']' does not match opening parenthesis '('
+=== #8 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-xdmat9k5\main.py", line 8
+    if R>kc: print(A([x1],y1]) "nam ngoai duong tron")
+                            ^
+SyntaxError: closing parenthesis ']' does not match opening parenthesis '('
+=== #9 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-s9lrolnc\main.py", line 8
+    if R>kc: print(A([x1],y1]) "nam ngoai duong tron")
+                            ^
+SyntaxError: closing parenthesis ']' does not match opening parenthesis '('
+=== #10 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-lxs7hk_j\main.py", line 8
+    if R>kc: print(A([x1],y1]) "nam ngoai duong tron")
+                            ^
+SyntaxError: closing parenthesis ']' does not match opening parenthesis '('

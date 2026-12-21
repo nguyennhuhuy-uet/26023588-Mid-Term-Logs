@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-6g_33m39\main.py", line 7
+    elif R=kc: print("A(x1,y1) nam tren duong tron")
+         ^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #2 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-yd24hryb\main.py", line 7
+    elif R=kc: print("A(x1,y1) nam tren duong tron")
+         ^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #3 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-sdse43o9\main.py", line 7
+    elif R=kc: print("A(x1,y1) nam tren duong tron")
+         ^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #4 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-8clqbfwn\main.py", line 7
+    elif R=kc: print("A(x1,y1) nam tren duong tron")
+         ^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #5 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-zjzapyjj\main.py", line 7
+    elif R=kc: print("A(x1,y1) nam tren duong tron")
+         ^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #6 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-lskyzox1\main.py", line 7
+    elif R=kc: print("A(x1,y1) nam tren duong tron")
+         ^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #7 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-jhctpjwb\main.py", line 7
+    elif R=kc: print("A(x1,y1) nam tren duong tron")
+         ^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #8 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-1gn29ab7\main.py", line 7
+    elif R=kc: print("A(x1,y1) nam tren duong tron")
+         ^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #9 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-cvwtxzdg\main.py", line 7
+    elif R=kc: print("A(x1,y1) nam tren duong tron")
+         ^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #10 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-nadntug_\main.py", line 7
+    elif R=kc: print("A(x1,y1) nam tren duong tron")
+         ^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?

@@ -1,0 +1,60 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-m3k4cive\main.py", line 11, in <module>
+    print(A[x1],[y1])
+          ^
+NameError: name 'A' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-ioyjqp9v\main.py", line 11, in <module>
+    print(A[x1],[y1])
+          ^
+NameError: name 'A' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-n1zxfqpw\main.py", line 11, in <module>
+    print(A[x1],[y1])
+          ^
+NameError: name 'A' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-9ywiwqi4\main.py", line 11, in <module>
+    print(A[x1],[y1])
+          ^
+NameError: name 'A' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-3e8d686w\main.py", line 11, in <module>
+    print(A[x1],[y1])
+          ^
+NameError: name 'A' is not defined
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-krpgea40\main.py", line 11, in <module>
+    print(A[x1],[y1])
+          ^
+NameError: name 'A' is not defined
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-06v8_jqf\main.py", line 11, in <module>
+    print(A[x1],[y1])
+          ^
+NameError: name 'A' is not defined
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-e6tkivcj\main.py", line 11, in <module>
+    print(A[x1],[y1])
+          ^
+NameError: name 'A' is not defined
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-0bfydy1g\main.py", line 11, in <module>
+    print(A[x1],[y1])
+          ^
+NameError: name 'A' is not defined
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-0n38gcmz\main.py", line 11, in <module>
+    print(A[x1],[y1])
+          ^
+NameError: name 'A' is not defined

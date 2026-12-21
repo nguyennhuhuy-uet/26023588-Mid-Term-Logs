@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-pumh7wpy\main.py", line 8
+    if R>kc: print(A[x1],[y1] "nam ngoai duong tron")
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #2 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-c_3bl0fq\main.py", line 8
+    if R>kc: print(A[x1],[y1] "nam ngoai duong tron")
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #3 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-631oekgt\main.py", line 8
+    if R>kc: print(A[x1],[y1] "nam ngoai duong tron")
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #4 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-zlnqhkx5\main.py", line 8
+    if R>kc: print(A[x1],[y1] "nam ngoai duong tron")
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #5 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-f9iel7_2\main.py", line 8
+    if R>kc: print(A[x1],[y1] "nam ngoai duong tron")
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #6 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-uz1x_mrq\main.py", line 8
+    if R>kc: print(A[x1],[y1] "nam ngoai duong tron")
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #7 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-a82o6emp\main.py", line 8
+    if R>kc: print(A[x1],[y1] "nam ngoai duong tron")
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #8 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-qockhfx3\main.py", line 8
+    if R>kc: print(A[x1],[y1] "nam ngoai duong tron")
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #9 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-2izv3s9o\main.py", line 8
+    if R>kc: print(A[x1],[y1] "nam ngoai duong tron")
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #10 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-pyl9s88b\main.py", line 8
+    if R>kc: print(A[x1],[y1] "nam ngoai duong tron")
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?

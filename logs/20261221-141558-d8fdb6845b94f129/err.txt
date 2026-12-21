@@ -1,0 +1,60 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-sv3cw6z4\main.py", line 3, in <module>
+    x1,y1= str(float,input().split())
+           ~~~^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: str() argument 'encoding' must be str, not list
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-n_dwprkd\main.py", line 3, in <module>
+    x1,y1= str(float,input().split())
+           ~~~^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: str() argument 'encoding' must be str, not list
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-uhxhbvpu\main.py", line 3, in <module>
+    x1,y1= str(float,input().split())
+           ~~~^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: str() argument 'encoding' must be str, not list
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-d58m_md1\main.py", line 3, in <module>
+    x1,y1= str(float,input().split())
+           ~~~^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: str() argument 'encoding' must be str, not list
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-h7z081n4\main.py", line 3, in <module>
+    x1,y1= str(float,input().split())
+           ~~~^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: str() argument 'encoding' must be str, not list
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-pmvsvfrx\main.py", line 3, in <module>
+    x1,y1= str(float,input().split())
+           ~~~^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: str() argument 'encoding' must be str, not list
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-zguyzyhs\main.py", line 3, in <module>
+    x1,y1= str(float,input().split())
+           ~~~^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: str() argument 'encoding' must be str, not list
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-0vcz66yo\main.py", line 3, in <module>
+    x1,y1= str(float,input().split())
+           ~~~^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: str() argument 'encoding' must be str, not list
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-q4qf78gu\main.py", line 3, in <module>
+    x1,y1= str(float,input().split())
+           ~~~^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: str() argument 'encoding' must be str, not list
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-se5zw87d\main.py", line 3, in <module>
+    x1,y1= str(float,input().split())
+           ~~~^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: str() argument 'encoding' must be str, not list

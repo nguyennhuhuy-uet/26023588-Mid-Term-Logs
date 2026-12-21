@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-uav763h3\main.py", line 8
+    if R>kc: print('A'+x1,y1 " nam ngoai duong tron")
+                             ^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-mted8akv\main.py", line 8
+    if R>kc: print('A'+x1,y1 " nam ngoai duong tron")
+                             ^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-vt8do1_m\main.py", line 8
+    if R>kc: print('A'+x1,y1 " nam ngoai duong tron")
+                             ^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-tvv38fft\main.py", line 8
+    if R>kc: print('A'+x1,y1 " nam ngoai duong tron")
+                             ^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-2b5uawxx\main.py", line 8
+    if R>kc: print('A'+x1,y1 " nam ngoai duong tron")
+                             ^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax
+=== #6 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-t1urt2tv\main.py", line 8
+    if R>kc: print('A'+x1,y1 " nam ngoai duong tron")
+                             ^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax
+=== #7 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-bt859acn\main.py", line 8
+    if R>kc: print('A'+x1,y1 " nam ngoai duong tron")
+                             ^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax
+=== #8 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-1_m2jgyl\main.py", line 8
+    if R>kc: print('A'+x1,y1 " nam ngoai duong tron")
+                             ^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax
+=== #9 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-3pb1dnqv\main.py", line 8
+    if R>kc: print('A'+x1,y1 " nam ngoai duong tron")
+                             ^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax
+=== #10 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-9j_37bdg\main.py", line 8
+    if R>kc: print('A'+x1,y1 " nam ngoai duong tron")
+                             ^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax

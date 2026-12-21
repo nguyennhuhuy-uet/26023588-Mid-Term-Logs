@@ -1,0 +1,80 @@
+=== #1 ===
+A([x1,y1]) nam tren duong tron
+=== #2 ===
+A([x1,y1]) nam tren duong tron
+=== #3 ===
+A([x1,y1]) nam ngoai duong tron
+=== #4 ===
+A([x1,y1]) nam ngoai duong tron
+=== #5 ===
+A([x1,y1] nam ngoai duong tron
+=== #6 ===
+A([x1,y1]) nam tren duong tron
+=== #7 ===
+A([x1,y1]) nam tren duong tron
+=== #8 ===
+A([x1,y1]) nam tren duong tron
+=== #9 ===
+A([x1,y1]) nam ngoai duong tron
+=== #10 ===
+A([x1,y1]) nam ngoai duong tron
+=== #11 ===
+A([x1,y1]) nam tren duong tron
+=== #12 ===
+A([x1,y1]) nam tren duong tron
+=== #13 ===
+A([x1,y1]) nam ngoai duong tron
+=== #14 ===
+A([x1,y1]) nam ngoai duong tron
+=== #15 ===
+A([x1,y1] nam ngoai duong tron
+=== #16 ===
+A([x1,y1]) nam tren duong tron
+=== #17 ===
+A([x1,y1]) nam tren duong tron
+=== #18 ===
+A([x1,y1]) nam tren duong tron
+=== #19 ===
+A([x1,y1]) nam ngoai duong tron
+=== #20 ===
+A([x1,y1]) nam ngoai duong tron
+=== #21 ===
+A([x1,y1]) nam tren duong tron
+=== #22 ===
+A([x1,y1]) nam tren duong tron
+=== #23 ===
+A([x1,y1]) nam ngoai duong tron
+=== #24 ===
+A([x1,y1]) nam ngoai duong tron
+=== #25 ===
+A([x1,y1] nam ngoai duong tron
+=== #26 ===
+A([x1,y1]) nam tren duong tron
+=== #27 ===
+A([x1,y1]) nam tren duong tron
+=== #28 ===
+A([x1,y1]) nam tren duong tron
+=== #29 ===
+A([x1,y1]) nam ngoai duong tron
+=== #30 ===
+A([x1,y1]) nam ngoai duong tron
+=== #31 ===
+A([x1,y1]) nam tren duong tron
+=== #32 ===
+A([x1,y1]) nam tren duong tron
+=== #33 ===
+A([x1,y1]) nam ngoai duong tron
+=== #34 ===
+A([x1,y1]) nam ngoai duong tron
+=== #35 ===
+A([x1,y1] nam ngoai duong tron
+=== #36 ===
+A([x1,y1]) nam tren duong tron
+=== #37 ===
+A([x1,y1]) nam tren duong tron
+=== #38 ===
+A([x1,y1]) nam tren duong tron
+=== #39 ===
+A([x1,y1]) nam ngoai duong tron
+=== #40 ===
+A([x1,y1]) nam ngoai duong tron

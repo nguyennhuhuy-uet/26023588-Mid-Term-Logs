@@ -1,0 +1,60 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-z6heek_6\main.py", line 8, in <module>
+    x1,y1=str
+    ^^^^^
+TypeError: cannot unpack non-iterable type object
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-ce0maz92\main.py", line 8, in <module>
+    x1,y1=str
+    ^^^^^
+TypeError: cannot unpack non-iterable type object
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-y8unvvm1\main.py", line 8, in <module>
+    x1,y1=str
+    ^^^^^
+TypeError: cannot unpack non-iterable type object
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-jyguw0lx\main.py", line 8, in <module>
+    x1,y1=str
+    ^^^^^
+TypeError: cannot unpack non-iterable type object
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-5kcn4mvj\main.py", line 8, in <module>
+    x1,y1=str
+    ^^^^^
+TypeError: cannot unpack non-iterable type object
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-vvf_womc\main.py", line 8, in <module>
+    x1,y1=str
+    ^^^^^
+TypeError: cannot unpack non-iterable type object
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-sroldklp\main.py", line 8, in <module>
+    x1,y1=str
+    ^^^^^
+TypeError: cannot unpack non-iterable type object
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-531_5am5\main.py", line 8, in <module>
+    x1,y1=str
+    ^^^^^
+TypeError: cannot unpack non-iterable type object
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-ua8nxjk5\main.py", line 8, in <module>
+    x1,y1=str
+    ^^^^^
+TypeError: cannot unpack non-iterable type object
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-frtncuiu\main.py", line 8, in <module>
+    x1,y1=str
+    ^^^^^
+TypeError: cannot unpack non-iterable type object

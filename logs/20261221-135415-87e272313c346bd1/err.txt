@@ -1,0 +1,50 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-hm7tf_u4\main.py", line 5, in <module>
+    kc= math.isqrt((x1-x0)**2+(y1-y0)**2)
+TypeError: 'float' object cannot be interpreted as an integer
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-kr2g929y\main.py", line 5, in <module>
+    kc= math.isqrt((x1-x0)**2+(y1-y0)**2)
+TypeError: 'float' object cannot be interpreted as an integer
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-qtsu_i46\main.py", line 5, in <module>
+    kc= math.isqrt((x1-x0)**2+(y1-y0)**2)
+TypeError: 'float' object cannot be interpreted as an integer
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-8ngw_v7o\main.py", line 5, in <module>
+    kc= math.isqrt((x1-x0)**2+(y1-y0)**2)
+TypeError: 'float' object cannot be interpreted as an integer
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-_fetk0dh\main.py", line 5, in <module>
+    kc= math.isqrt((x1-x0)**2+(y1-y0)**2)
+TypeError: 'float' object cannot be interpreted as an integer
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-6byfembf\main.py", line 5, in <module>
+    kc= math.isqrt((x1-x0)**2+(y1-y0)**2)
+TypeError: 'float' object cannot be interpreted as an integer
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-amagl1cc\main.py", line 5, in <module>
+    kc= math.isqrt((x1-x0)**2+(y1-y0)**2)
+TypeError: 'float' object cannot be interpreted as an integer
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-xbc5tuk4\main.py", line 5, in <module>
+    kc= math.isqrt((x1-x0)**2+(y1-y0)**2)
+TypeError: 'float' object cannot be interpreted as an integer
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-2z7nko00\main.py", line 5, in <module>
+    kc= math.isqrt((x1-x0)**2+(y1-y0)**2)
+TypeError: 'float' object cannot be interpreted as an integer
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-nf1zzj7t\main.py", line 5, in <module>
+    kc= math.isqrt((x1-x0)**2+(y1-y0)**2)
+TypeError: 'float' object cannot be interpreted as an integer

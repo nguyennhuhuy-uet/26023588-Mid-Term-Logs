@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-513cy2r_\main.py", line 11
+    print(f"{A[x1],[y1]})
+          ^
+SyntaxError: unterminated f-string literal (detected at line 11)
+=== #2 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-r9k3vo7r\main.py", line 11
+    print(f"{A[x1],[y1]})
+          ^
+SyntaxError: unterminated f-string literal (detected at line 11)
+=== #3 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-xgjm27fu\main.py", line 11
+    print(f"{A[x1],[y1]})
+          ^
+SyntaxError: unterminated f-string literal (detected at line 11)
+=== #4 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-nb46zplh\main.py", line 11
+    print(f"{A[x1],[y1]})
+          ^
+SyntaxError: unterminated f-string literal (detected at line 11)
+=== #5 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-ugngxc89\main.py", line 11
+    print(f"{A[x1],[y1]})
+          ^
+SyntaxError: unterminated f-string literal (detected at line 11)
+=== #6 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-9d9mte7j\main.py", line 11
+    print(f"{A[x1],[y1]})
+          ^
+SyntaxError: unterminated f-string literal (detected at line 11)
+=== #7 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-7go6leju\main.py", line 11
+    print(f"{A[x1],[y1]})
+          ^
+SyntaxError: unterminated f-string literal (detected at line 11)
+=== #8 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-0h9oruu5\main.py", line 11
+    print(f"{A[x1],[y1]})
+          ^
+SyntaxError: unterminated f-string literal (detected at line 11)
+=== #9 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-iwhaortz\main.py", line 11
+    print(f"{A[x1],[y1]})
+          ^
+SyntaxError: unterminated f-string literal (detected at line 11)
+=== #10 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-fnxotcq_\main.py", line 11
+    print(f"{A[x1],[y1]})
+          ^
+SyntaxError: unterminated f-string literal (detected at line 11)

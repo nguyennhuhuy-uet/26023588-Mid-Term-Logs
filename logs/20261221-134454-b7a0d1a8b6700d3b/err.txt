@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-m7cnflmh\main.py", line 3
+    print(f'{F.2f}')
+               ^
+SyntaxError: invalid decimal literal
+=== #2 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-l891c_pb\main.py", line 3
+    print(f'{F.2f}')
+               ^
+SyntaxError: invalid decimal literal
+=== #3 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-mrzlm5fk\main.py", line 3
+    print(f'{F.2f}')
+               ^
+SyntaxError: invalid decimal literal
+=== #4 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-2sh3ueex\main.py", line 3
+    print(f'{F.2f}')
+               ^
+SyntaxError: invalid decimal literal
+=== #5 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-k1xznbk8\main.py", line 3
+    print(f'{F.2f}')
+               ^
+SyntaxError: invalid decimal literal

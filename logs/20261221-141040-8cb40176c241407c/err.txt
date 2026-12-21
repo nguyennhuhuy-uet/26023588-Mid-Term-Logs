@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-vht4cwx1\main.py", line 7
+    b=f"{y1}:.2f
+      ^
+SyntaxError: unterminated f-string literal (detected at line 7)
+=== #2 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-isxmuqqf\main.py", line 7
+    b=f"{y1}:.2f
+      ^
+SyntaxError: unterminated f-string literal (detected at line 7)
+=== #3 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-fg5mo704\main.py", line 7
+    b=f"{y1}:.2f
+      ^
+SyntaxError: unterminated f-string literal (detected at line 7)
+=== #4 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-e1ybyryo\main.py", line 7
+    b=f"{y1}:.2f
+      ^
+SyntaxError: unterminated f-string literal (detected at line 7)
+=== #5 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-afc20_7e\main.py", line 7
+    b=f"{y1}:.2f
+      ^
+SyntaxError: unterminated f-string literal (detected at line 7)
+=== #6 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-4v1mn8j0\main.py", line 7
+    b=f"{y1}:.2f
+      ^
+SyntaxError: unterminated f-string literal (detected at line 7)
+=== #7 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-gn70mel0\main.py", line 7
+    b=f"{y1}:.2f
+      ^
+SyntaxError: unterminated f-string literal (detected at line 7)
+=== #8 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-4m71a4eu\main.py", line 7
+    b=f"{y1}:.2f
+      ^
+SyntaxError: unterminated f-string literal (detected at line 7)
+=== #9 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-siif31c7\main.py", line 7
+    b=f"{y1}:.2f
+      ^
+SyntaxError: unterminated f-string literal (detected at line 7)
+=== #10 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-5z048_79\main.py", line 7
+    b=f"{y1}:.2f
+      ^
+SyntaxError: unterminated f-string literal (detected at line 7)

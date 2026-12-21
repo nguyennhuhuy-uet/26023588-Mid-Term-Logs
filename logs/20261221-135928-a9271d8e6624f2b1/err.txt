@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-sxlyro1j\main.py", line 6
+    if R>kc: print("A(f"{x1,y1}:2f") nam ngoai duong tron")
+                                ^
+SyntaxError: invalid decimal literal
+=== #2 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-ujcto69a\main.py", line 6
+    if R>kc: print("A(f"{x1,y1}:2f") nam ngoai duong tron")
+                                ^
+SyntaxError: invalid decimal literal
+=== #3 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-tq8jgb0y\main.py", line 6
+    if R>kc: print("A(f"{x1,y1}:2f") nam ngoai duong tron")
+                                ^
+SyntaxError: invalid decimal literal
+=== #4 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-kz1dzj7d\main.py", line 6
+    if R>kc: print("A(f"{x1,y1}:2f") nam ngoai duong tron")
+                                ^
+SyntaxError: invalid decimal literal
+=== #5 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-uzotsv3q\main.py", line 6
+    if R>kc: print("A(f"{x1,y1}:2f") nam ngoai duong tron")
+                                ^
+SyntaxError: invalid decimal literal
+=== #6 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-ah2_7jwo\main.py", line 6
+    if R>kc: print("A(f"{x1,y1}:2f") nam ngoai duong tron")
+                                ^
+SyntaxError: invalid decimal literal
+=== #7 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-jcxbenc6\main.py", line 6
+    if R>kc: print("A(f"{x1,y1}:2f") nam ngoai duong tron")
+                                ^
+SyntaxError: invalid decimal literal
+=== #8 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-08b93wod\main.py", line 6
+    if R>kc: print("A(f"{x1,y1}:2f") nam ngoai duong tron")
+                                ^
+SyntaxError: invalid decimal literal
+=== #9 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-tld6zki7\main.py", line 6
+    if R>kc: print("A(f"{x1,y1}:2f") nam ngoai duong tron")
+                                ^
+SyntaxError: invalid decimal literal
+=== #10 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-7bqbrtjz\main.py", line 6
+    if R>kc: print("A(f"{x1,y1}:2f") nam ngoai duong tron")
+                                ^
+SyntaxError: invalid decimal literal

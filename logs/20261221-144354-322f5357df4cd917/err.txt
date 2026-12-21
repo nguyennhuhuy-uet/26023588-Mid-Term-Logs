@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-ek6qcr_5\main.py", line 11
+    print((x1),,(y1))
+               ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-kpgpibs9\main.py", line 11
+    print((x1),,(y1))
+               ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-q3iju5yj\main.py", line 11
+    print((x1),,(y1))
+               ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-9so4rdoi\main.py", line 11
+    print((x1),,(y1))
+               ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-4scw_4ef\main.py", line 11
+    print((x1),,(y1))
+               ^
+SyntaxError: invalid syntax
+=== #6 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-8vrf7c3i\main.py", line 11
+    print((x1),,(y1))
+               ^
+SyntaxError: invalid syntax
+=== #7 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-0j4e0h8p\main.py", line 11
+    print((x1),,(y1))
+               ^
+SyntaxError: invalid syntax
+=== #8 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-l6gf2of1\main.py", line 11
+    print((x1),,(y1))
+               ^
+SyntaxError: invalid syntax
+=== #9 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-04xycxwk\main.py", line 11
+    print((x1),,(y1))
+               ^
+SyntaxError: invalid syntax
+=== #10 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-vheuycek\main.py", line 11
+    print((x1),,(y1))
+               ^
+SyntaxError: invalid syntax

@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-wtmrrjds\main.py", line 8
+    if R>kc: print('A([x1,y1] nam ngoai duong tron")
+                   ^
+SyntaxError: unterminated string literal (detected at line 8)
+=== #2 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-kqj70m2d\main.py", line 8
+    if R>kc: print('A([x1,y1] nam ngoai duong tron")
+                   ^
+SyntaxError: unterminated string literal (detected at line 8)
+=== #3 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-bq6pv250\main.py", line 8
+    if R>kc: print('A([x1,y1] nam ngoai duong tron")
+                   ^
+SyntaxError: unterminated string literal (detected at line 8)
+=== #4 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-4nphwu3v\main.py", line 8
+    if R>kc: print('A([x1,y1] nam ngoai duong tron")
+                   ^
+SyntaxError: unterminated string literal (detected at line 8)
+=== #5 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-jwmibnyy\main.py", line 8
+    if R>kc: print('A([x1,y1] nam ngoai duong tron")
+                   ^
+SyntaxError: unterminated string literal (detected at line 8)
+=== #6 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-1zi1cphb\main.py", line 8
+    if R>kc: print('A([x1,y1] nam ngoai duong tron")
+                   ^
+SyntaxError: unterminated string literal (detected at line 8)
+=== #7 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-44ys13yi\main.py", line 8
+    if R>kc: print('A([x1,y1] nam ngoai duong tron")
+                   ^
+SyntaxError: unterminated string literal (detected at line 8)
+=== #8 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-mdeuh7gk\main.py", line 8
+    if R>kc: print('A([x1,y1] nam ngoai duong tron")
+                   ^
+SyntaxError: unterminated string literal (detected at line 8)
+=== #9 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-uhivaugs\main.py", line 8
+    if R>kc: print('A([x1,y1] nam ngoai duong tron")
+                   ^
+SyntaxError: unterminated string literal (detected at line 8)
+=== #10 ===
+  File "C:\Users\huyng\AppData\Local\Temp\py-run-vsxxqg51\main.py", line 8
+    if R>kc: print('A([x1,y1] nam ngoai duong tron")
+                   ^
+SyntaxError: unterminated string literal (detected at line 8)
